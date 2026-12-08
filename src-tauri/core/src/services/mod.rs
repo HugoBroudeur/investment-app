@@ -1,0 +1,15 @@
+pub mod alerts;
+pub mod backtest;
+pub mod budget;
+pub mod classify;
+pub mod dips;
+pub mod drift;
+pub mod email_presets;
+pub mod enrich;
+pub mod history;
+pub mod merge;
+pub mod performance;
+pub mod prices;
+pub mod strategy_library;
+pub mod valuation;
+pub mod watchlist;

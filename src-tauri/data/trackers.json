@@ -1,0 +1,1025 @@
+{
+ "about": "Tracker ETFs (LSE) and index funds commonly bought in a UK Stocks & Shares ISA. Hand-made 2026-11-29: not checked against the Scottish Widows platform, whose full range is only visible when logged in. Running costs (ocf_pct) are approximate: check the factsheet.",
+ "trackers": [
+  {
+   "ticker": "VUKE",
+   "name": "Vanguard FTSE 100 UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE 100",
+   "asset_class": "uk_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.09
+  },
+  {
+   "ticker": "VUKG",
+   "name": "Vanguard FTSE 100 UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "FTSE 100",
+   "asset_class": "uk_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.09
+  },
+  {
+   "ticker": "VMID",
+   "name": "Vanguard FTSE 250 UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE 250",
+   "asset_class": "uk_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": "VMIG",
+   "name": "Vanguard FTSE 250 UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "FTSE 250",
+   "asset_class": "uk_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": "VUSA",
+   "name": "Vanguard S&P 500 UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "S&P 500",
+   "asset_class": "us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.07
+  },
+  {
+   "ticker": "VUAG",
+   "name": "Vanguard S&P 500 UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "S&P 500",
+   "asset_class": "us_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.07
+  },
+  {
+   "ticker": "VNRT",
+   "name": "Vanguard FTSE North America UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE North America",
+   "asset_class": "us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": "VWRL",
+   "name": "Vanguard FTSE All-World UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE All-World",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.19
+  },
+  {
+   "ticker": "VWRP",
+   "name": "Vanguard FTSE All-World UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "FTSE All-World",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.19
+  },
+  {
+   "ticker": "VHYL",
+   "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE All-World High Dividend Yield",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.29
+  },
+  {
+   "ticker": "VHYG",
+   "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "FTSE All-World High Dividend Yield",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.29
+  },
+  {
+   "ticker": "VEVE",
+   "name": "Vanguard FTSE Developed World UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE Developed",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.12
+  },
+  {
+   "ticker": "VHVG",
+   "name": "Vanguard FTSE Developed World UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "FTSE Developed",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.12
+  },
+  {
+   "ticker": "VFEM",
+   "name": "Vanguard FTSE Emerging Markets UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE Emerging",
+   "asset_class": "emerging_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.22
+  },
+  {
+   "ticker": "VFEG",
+   "name": "Vanguard FTSE Emerging Markets UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "FTSE Emerging",
+   "asset_class": "emerging_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.22
+  },
+  {
+   "ticker": "VERX",
+   "name": "Vanguard FTSE Developed Europe ex UK UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE Developed Europe ex UK",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": "VERG",
+   "name": "Vanguard FTSE Developed Europe ex UK UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "FTSE Developed Europe ex UK",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": "VEUR",
+   "name": "Vanguard FTSE Developed Europe UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE Developed Europe",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": "VEUA",
+   "name": "Vanguard FTSE Developed Europe UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "FTSE Developed Europe",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": "VJPN",
+   "name": "Vanguard FTSE Japan UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE Japan",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.15
+  },
+  {
+   "ticker": "VJPB",
+   "name": "Vanguard FTSE Japan UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "FTSE Japan",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.15
+  },
+  {
+   "ticker": "VAPX",
+   "name": "Vanguard FTSE Developed Asia Pacific ex Japan UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "FTSE Developed Asia Pacific ex Japan",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.15
+  },
+  {
+   "ticker": "VGOV",
+   "name": "Vanguard U.K. Gilt UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "Bloomberg Sterling Gilt Float Adjusted",
+   "asset_class": "government_bonds",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.07
+  },
+  {
+   "ticker": "VAGP",
+   "name": "Vanguard Global Aggregate Bond UCITS ETF GBP Hedged (Acc)",
+   "issuer": "Vanguard",
+   "index": "Bloomberg Global Aggregate (GBP hedged)",
+   "asset_class": "global_bonds",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": "VUCP",
+   "name": "Vanguard USD Corporate Bond UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "Bloomberg US Corporate",
+   "asset_class": "corporate_bonds",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.09
+  },
+  {
+   "ticker": "VEMT",
+   "name": "Vanguard USD Emerging Markets Government Bond UCITS ETF",
+   "issuer": "Vanguard",
+   "index": "Bloomberg EM USD Sovereign",
+   "asset_class": "global_bonds",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.25
+  },
+  {
+   "ticker": "V20A",
+   "name": "Vanguard LifeStrategy 20% Equity UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "Vanguard LifeStrategy 20% equity mix",
+   "asset_class": "multi_asset",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.25
+  },
+  {
+   "ticker": "V40A",
+   "name": "Vanguard LifeStrategy 40% Equity UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "Vanguard LifeStrategy 40% equity mix",
+   "asset_class": "multi_asset",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.25
+  },
+  {
+   "ticker": "V60A",
+   "name": "Vanguard LifeStrategy 60% Equity UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "Vanguard LifeStrategy 60% equity mix",
+   "asset_class": "multi_asset",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.25
+  },
+  {
+   "ticker": "V80A",
+   "name": "Vanguard LifeStrategy 80% Equity UCITS ETF (Acc)",
+   "issuer": "Vanguard",
+   "index": "Vanguard LifeStrategy 80% equity mix",
+   "asset_class": "multi_asset",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.25
+  },
+  {
+   "ticker": "ISF",
+   "name": "iShares Core FTSE 100 UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE 100",
+   "asset_class": "uk_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.07
+  },
+  {
+   "ticker": "CUKX",
+   "name": "iShares FTSE 100 UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE 100",
+   "asset_class": "uk_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.07
+  },
+  {
+   "ticker": "MIDD",
+   "name": "iShares FTSE 250 UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE 250",
+   "asset_class": "uk_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.4
+  },
+  {
+   "ticker": "IUKD",
+   "name": "iShares UK Dividend UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE UK Dividend+",
+   "asset_class": "uk_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.4
+  },
+  {
+   "ticker": "CSP1",
+   "name": "iShares Core S&P 500 UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "S&P 500",
+   "asset_class": "us_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.07
+  },
+  {
+   "ticker": "IUSA",
+   "name": "iShares Core S&P 500 UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "S&P 500",
+   "asset_class": "us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.07
+  },
+  {
+   "ticker": "CNX1",
+   "name": "iShares Nasdaq 100 UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "Nasdaq-100",
+   "asset_class": "us_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.3
+  },
+  {
+   "ticker": "ISP6",
+   "name": "iShares S&P SmallCap 600 UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "S&P SmallCap 600",
+   "asset_class": "small_cap_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": null
+  },
+  {
+   "ticker": "SWDA",
+   "name": "iShares Core MSCI World UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI World",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.2
+  },
+  {
+   "ticker": "IWRD",
+   "name": "iShares MSCI World UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI World",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.5
+  },
+  {
+   "ticker": "SSAC",
+   "name": "iShares MSCI ACWI UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI ACWI",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.2
+  },
+  {
+   "ticker": "WLDS",
+   "name": "iShares MSCI World Small Cap UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI World Small Cap",
+   "asset_class": "small_cap_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.35
+  },
+  {
+   "ticker": "IWFV",
+   "name": "iShares Edge MSCI World Value Factor UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI World Enhanced Value",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.25
+  },
+  {
+   "ticker": "IWFQ",
+   "name": "iShares Edge MSCI World Quality Factor UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI World Sector Neutral Quality",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.25
+  },
+  {
+   "ticker": "IWFM",
+   "name": "iShares Edge MSCI World Momentum Factor UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI World Momentum",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.25
+  },
+  {
+   "ticker": "EMIM",
+   "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI Emerging Markets IMI",
+   "asset_class": "emerging_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.18
+  },
+  {
+   "ticker": "IEEM",
+   "name": "iShares MSCI EM UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI Emerging Markets",
+   "asset_class": "emerging_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.18
+  },
+  {
+   "ticker": "FXC",
+   "name": "iShares China Large Cap UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE China 50",
+   "asset_class": "emerging_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.74
+  },
+  {
+   "ticker": "IJPN",
+   "name": "iShares MSCI Japan UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI Japan",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": null
+  },
+  {
+   "ticker": "IMEU",
+   "name": "iShares Core MSCI Europe UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI Europe",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.12
+  },
+  {
+   "ticker": "IEUX",
+   "name": "iShares MSCI Europe ex-UK UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "MSCI Europe ex UK",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.4
+  },
+  {
+   "ticker": "IDVY",
+   "name": "iShares Euro Dividend UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "EURO STOXX Select Dividend 30",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.4
+  },
+  {
+   "ticker": "IAPD",
+   "name": "iShares Asia Pacific Dividend UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "Dow Jones Asia/Pacific Select Dividend 50",
+   "asset_class": "developed_ex_us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.59
+  },
+  {
+   "ticker": "IUKP",
+   "name": "iShares UK Property UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE EPRA Nareit UK",
+   "asset_class": "property",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.4
+  },
+  {
+   "ticker": "IWDP",
+   "name": "iShares Developed Markets Property Yield UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE EPRA Nareit Developed Dividend+",
+   "asset_class": "property",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.59
+  },
+  {
+   "ticker": "IUSP",
+   "name": "iShares US Property Yield UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE EPRA Nareit United States Dividend+",
+   "asset_class": "property",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.4
+  },
+  {
+   "ticker": "INFR",
+   "name": "iShares Global Infrastructure UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE Global Core Infrastructure",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.65
+  },
+  {
+   "ticker": "IH2O",
+   "name": "iShares Global Water UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "S&P Global Water",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.65
+  },
+  {
+   "ticker": "INRG",
+   "name": "iShares Global Clean Energy UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "S&P Global Clean Energy",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.65
+  },
+  {
+   "ticker": "HEAL",
+   "name": "iShares Healthcare Innovation UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "iSTOXX FactSet Breakthrough Healthcare",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.4
+  },
+  {
+   "ticker": "RBOT",
+   "name": "iShares Automation & Robotics UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "iSTOXX FactSet Automation & Robotics",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.4
+  },
+  {
+   "ticker": "SPGP",
+   "name": "iShares Gold Producers UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "S&P Commodity Producers Gold",
+   "asset_class": "natural_resources",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.55
+  },
+  {
+   "ticker": "SGLN",
+   "name": "iShares Physical Gold ETC",
+   "issuer": "iShares (BlackRock)",
+   "index": "Gold spot price",
+   "asset_class": "gold",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.12
+  },
+  {
+   "ticker": "IGLT",
+   "name": "iShares Core UK Gilts UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE Actuaries UK Conventional Gilts All Stocks",
+   "asset_class": "government_bonds",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.07
+  },
+  {
+   "ticker": "IGLS",
+   "name": "iShares UK Gilts 0-5yr UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE Actuaries UK Conventional Gilts up to 5 Years",
+   "asset_class": "government_bonds",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.07
+  },
+  {
+   "ticker": "INXG",
+   "name": "iShares £ Index-Linked Gilts UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "FTSE Actuaries UK Index-Linked Gilts Over 5 Years",
+   "asset_class": "inflation_linked_bonds",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": "ITPS",
+   "name": "iShares $ TIPS UCITS ETF (Acc)",
+   "issuer": "iShares (BlackRock)",
+   "index": "Bloomberg US Government Inflation-Linked",
+   "asset_class": "inflation_linked_bonds",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": "SLXX",
+   "name": "iShares Core £ Corp Bond UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "Markit iBoxx GBP Liquid Corporates",
+   "asset_class": "corporate_bonds",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.2
+  },
+  {
+   "ticker": "IS15",
+   "name": "iShares £ Corp Bond 0-5yr UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "Markit iBoxx GBP Corporates 0-5",
+   "asset_class": "corporate_bonds",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.2
+  },
+  {
+   "ticker": "ERNS",
+   "name": "iShares £ Ultrashort Bond UCITS ETF",
+   "issuer": "iShares (BlackRock)",
+   "index": "Markit iBoxx GBP Liquid Investment Grade Ultrashort",
+   "asset_class": "cash",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.09
+  },
+  {
+   "ticker": "GLTL",
+   "name": "SPDR Bloomberg 15+ Year Gilt UCITS ETF",
+   "issuer": "SPDR (State Street)",
+   "index": "Bloomberg UK Gilt 15+ Year",
+   "asset_class": "government_bonds",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": null
+  },
+  {
+   "ticker": "UKDV",
+   "name": "SPDR S&P UK Dividend Aristocrats UCITS ETF",
+   "issuer": "SPDR (State Street)",
+   "index": "S&P UK High Yield Dividend Aristocrats",
+   "asset_class": "uk_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.3
+  },
+  {
+   "ticker": "XEUM",
+   "name": "Xtrackers MSCI Europe Mid Cap UCITS ETF 1C",
+   "issuer": "Xtrackers (DWS)",
+   "index": "MSCI Europe Mid Cap",
+   "asset_class": "small_cap_equity",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": null
+  },
+  {
+   "ticker": "EQQQ",
+   "name": "Invesco EQQQ Nasdaq-100 UCITS ETF",
+   "issuer": "Invesco",
+   "index": "Nasdaq-100",
+   "asset_class": "us_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.3
+  },
+  {
+   "ticker": "CMOP",
+   "name": "Invesco Bloomberg Commodity UCITS ETF",
+   "issuer": "Invesco",
+   "index": "Bloomberg Commodity",
+   "asset_class": "commodities",
+   "kind": "etf",
+   "income": "acc",
+   "ocf_pct": 0.19
+  },
+  {
+   "ticker": "HMWO",
+   "name": "HSBC MSCI World UCITS ETF",
+   "issuer": "HSBC",
+   "index": "MSCI World",
+   "asset_class": "global_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.15
+  },
+  {
+   "ticker": "HUKX",
+   "name": "HSBC FTSE 100 UCITS ETF",
+   "issuer": "HSBC",
+   "index": "FTSE 100",
+   "asset_class": "uk_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.07
+  },
+  {
+   "ticker": "HMEF",
+   "name": "HSBC MSCI Emerging Markets UCITS ETF",
+   "issuer": "HSBC",
+   "index": "MSCI Emerging Markets",
+   "asset_class": "emerging_equity",
+   "kind": "etf",
+   "income": "dist",
+   "ocf_pct": 0.15
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard LifeStrategy 20% Equity Fund Acc",
+   "issuer": "Vanguard",
+   "index": "Vanguard LifeStrategy 20% equity mix",
+   "asset_class": "multi_asset",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.22
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard LifeStrategy 40% Equity Fund Acc",
+   "issuer": "Vanguard",
+   "index": "Vanguard LifeStrategy 40% equity mix",
+   "asset_class": "multi_asset",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.22
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard LifeStrategy 60% Equity Fund Acc",
+   "issuer": "Vanguard",
+   "index": "Vanguard LifeStrategy 60% equity mix",
+   "asset_class": "multi_asset",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.22
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard LifeStrategy 80% Equity Fund Acc",
+   "issuer": "Vanguard",
+   "index": "Vanguard LifeStrategy 80% equity mix",
+   "asset_class": "multi_asset",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.22
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard LifeStrategy 100% Equity Fund Acc",
+   "issuer": "Vanguard",
+   "index": "Vanguard LifeStrategy 100% equity mix",
+   "asset_class": "multi_asset",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.22
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard FTSE Global All Cap Index Fund Acc",
+   "issuer": "Vanguard",
+   "index": "FTSE Global All Cap",
+   "asset_class": "global_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.23
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard FTSE Developed World ex-U.K. Equity Index Fund Acc",
+   "issuer": "Vanguard",
+   "index": "FTSE Developed ex UK",
+   "asset_class": "global_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.14
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard FTSE U.K. All Share Index Unit Trust Acc",
+   "issuer": "Vanguard",
+   "index": "FTSE All-Share",
+   "asset_class": "uk_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.06
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard U.S. Equity Index Fund Acc",
+   "issuer": "Vanguard",
+   "index": "S&P Total Market",
+   "asset_class": "us_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.1
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard Emerging Markets Stock Index Fund Acc",
+   "issuer": "Vanguard",
+   "index": "FTSE Emerging",
+   "asset_class": "emerging_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.23
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard U.K. Government Bond Index Fund Acc",
+   "issuer": "Vanguard",
+   "index": "Bloomberg UK Government Float Adjusted",
+   "asset_class": "government_bonds",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.12
+  },
+  {
+   "ticker": null,
+   "name": "Vanguard Global Bond Index Fund GBP Hedged Acc",
+   "issuer": "Vanguard",
+   "index": "Bloomberg Global Aggregate Float Adjusted (GBP hedged)",
+   "asset_class": "global_bonds",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.15
+  },
+  {
+   "ticker": null,
+   "name": "Fidelity Index World Fund P Acc",
+   "issuer": "Fidelity",
+   "index": "MSCI World",
+   "asset_class": "global_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.12
+  },
+  {
+   "ticker": null,
+   "name": "Fidelity Index US Fund P Acc",
+   "issuer": "Fidelity",
+   "index": "S&P 500",
+   "asset_class": "us_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.06
+  },
+  {
+   "ticker": null,
+   "name": "Fidelity Index UK Fund P Acc",
+   "issuer": "Fidelity",
+   "index": "FTSE All-Share",
+   "asset_class": "uk_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.06
+  },
+  {
+   "ticker": null,
+   "name": "Fidelity Index Emerging Markets Fund P Acc",
+   "issuer": "Fidelity",
+   "index": "MSCI Emerging Markets",
+   "asset_class": "emerging_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.2
+  },
+  {
+   "ticker": null,
+   "name": "L&G International Index Trust C Acc",
+   "issuer": "Legal & General",
+   "index": "FTSE World ex UK",
+   "asset_class": "global_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": null
+  },
+  {
+   "ticker": null,
+   "name": "L&G UK Index Trust C Acc",
+   "issuer": "Legal & General",
+   "index": "FTSE All-Share",
+   "asset_class": "uk_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": null
+  },
+  {
+   "ticker": null,
+   "name": "L&G Global Technology Index Trust C Acc",
+   "issuer": "Legal & General",
+   "index": "FTSE World Technology",
+   "asset_class": "global_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": null
+  },
+  {
+   "ticker": null,
+   "name": "HSBC FTSE All-World Index Fund C Acc",
+   "issuer": "HSBC",
+   "index": "FTSE All-World",
+   "asset_class": "global_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": 0.13
+  },
+  {
+   "ticker": null,
+   "name": "HSBC FTSE All-Share Index Fund C Acc",
+   "issuer": "HSBC",
+   "index": "FTSE All-Share",
+   "asset_class": "uk_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": null
+  },
+  {
+   "ticker": null,
+   "name": "HSBC American Index Fund C Acc",
+   "issuer": "HSBC",
+   "index": "S&P 500",
+   "asset_class": "us_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": null
+  },
+  {
+   "ticker": null,
+   "name": "Scottish Widows UK Tracker Fund",
+   "issuer": "Scottish Widows",
+   "index": "UK shares (see the factsheet)",
+   "asset_class": "uk_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": null
+  },
+  {
+   "ticker": null,
+   "name": "Scottish Widows UK Equity Tracker Fund",
+   "issuer": "Scottish Widows",
+   "index": "FTSE 100",
+   "asset_class": "uk_equity",
+   "kind": "fund",
+   "income": "acc",
+   "ocf_pct": null
+  }
+ ]
+}

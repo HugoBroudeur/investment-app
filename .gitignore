@@ -1,0 +1,11 @@
+node_modules
+dist
+# Panda
+styled-system
+# Rust
+src-tauri/target
+src-tauri/gen/schemas
+.env
+
+# Local notes for Claude Code (machine-specific paths)
+CLAUDE.local.md

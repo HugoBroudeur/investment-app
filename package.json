@@ -1,0 +1,29 @@
+{
+  "name": "investment-app",
+  "version": "0.1.0",
+  "description": "Manage a Scottish Widows Stocks & Shares ISA: portfolio, strategies, signals",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "prepare": "panda codegen",
+    "dev": "panda codegen && vite",
+    "build": "panda codegen && tsc --noEmit && vite build",
+    "serve": "vite preview",
+    "tauri": "tauri"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@ark-ui/solid": "^5.40.0",
+    "@tauri-apps/api": "^2",
+    "solid-js": "^1.9.3"
+  },
+  "devDependencies": {
+    "@pandacss/dev": "^2.6.0",
+    "@pandacss/preset-base": "^2.6.0",
+    "@pandacss/preset-panda": "^2.6.0",
+    "@tauri-apps/cli": "^2",
+    "typescript": "~6.0.3",
+    "vite": "^8.0.16",
+    "vite-plugin-solid": "^2.11.12"
+  }
+}

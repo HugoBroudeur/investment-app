@@ -1,0 +1,8 @@
+{
+ "providers": [
+  { "id": "alpha_vantage", "name": "Alpha Vantage", "key": "environment", "calls_per_day": 25, "calls_per_minute": 5, "default_calls_per_day": 25, "default_calls_per_minute": 5, "implemented": true, "first_for": ["weekly and monthly histories"] },
+  { "id": "eodhd", "name": "EODHD", "key": "keychain", "calls_per_day": 20, "calls_per_minute": null, "default_calls_per_day": 20, "default_calls_per_minute": null, "implemented": true, "first_for": ["latest prices", "daily closes"] },
+  { "id": "fmp", "name": "Financial Modeling Prep", "key": "none", "calls_per_day": 250, "calls_per_minute": null, "default_calls_per_day": 250, "default_calls_per_minute": null, "implemented": true, "first_for": ["ticker lookups"] }
+ ],
+ "data_dir": "/home/user/.local/share/investment-app"
+}

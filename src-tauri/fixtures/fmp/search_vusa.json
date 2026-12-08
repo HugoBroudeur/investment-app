@@ -1,0 +1,30 @@
+[
+  {
+    "symbol": "VUSA.L",
+    "name": "Vanguard S&P 500 UCITS ETF (USD) Distributing",
+    "currency": "GBP",
+    "exchangeFullName": "London Stock Exchange",
+    "exchange": "LSE"
+  },
+  {
+    "symbol": "VUSA.AS",
+    "name": "Vanguard S&P 500 UCITS ETF (USD) Distributing",
+    "currency": "EUR",
+    "exchangeFullName": "Euronext Amsterdam",
+    "exchange": "AMS"
+  },
+  {
+    "symbol": "VUSA.MI",
+    "name": "Vanguard S&P 500 UCITS ETF (USD) Distributing",
+    "currency": "EUR",
+    "exchangeFullName": "Italian Stock Exchange",
+    "exchange": "MIL"
+  },
+  {
+    "symbol": "VUSA.DE",
+    "name": "Vanguard S&P 500 UCITS ETF (USD) Distributing",
+    "currency": "EUR",
+    "exchangeFullName": "Deutsche Börse",
+    "exchange": "XETRA"
+  }
+]

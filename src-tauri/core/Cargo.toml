@@ -1,0 +1,11 @@
+[package]
+name = "invest-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "The domain: entities, value objects, domain services and ports. Pure Rust, no I/O."
+
+[dependencies]
+rust_decimal.workspace = true
+thiserror.workspace = true
+chrono.workspace = true

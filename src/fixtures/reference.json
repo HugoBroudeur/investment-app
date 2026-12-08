@@ -1,0 +1,5 @@
+{
+ "asset_classes": [["uk_equity","UK equity"],["us_equity","US equity"],["global_equity","Global equity"],["developed_ex_us_equity","Developed ex-US equity"],["emerging_equity","Emerging markets equity"],["small_cap_equity","Small-cap equity"],["property","Property / REITs"],["natural_resources","Natural resources"],["commodities","Commodities"],["gold","Gold"],["government_bonds","Government bonds (gilts)"],["inflation_linked_bonds","Inflation-linked bonds"],["corporate_bonds","Corporate bonds"],["global_bonds","Global bonds"],["cash","Cash"],["multi_asset","Multi-asset"],["unclassified","Unclassified"]],
+ "kinds": [["fund","Fund (OEIC / unit trust)"],["etf","ETF"],["investment_trust","Investment trust"],["stock","Share"],["bond","Bond / gilt"],["cash","Cash"],["other","Other"]],
+ "currencies": [["GBP","£ (GBP)"],["GBX","pence (GBX)"],["USD","$ (USD)"],["EUR","€ (EUR)"]]
+}
